@@ -13,3 +13,7 @@ A Nitro based version is also in development.
     Domain defaults to radio
     Aggregation defaults to genre
     PID defaults to all PIDS
+
+    Usage: d:\nodejs\bbcparse\populate_download_history.js pathspec
+
+    Usage: d:\nodejs\bbcparse\ignore.js [--quick|-q] pid [pid...]
