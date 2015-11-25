@@ -108,7 +108,9 @@ genre sport = Sport
   genre sport/tennis = Tennis
   genre sport/winterolympics = Winter Olympics
   genre sport/wintersports = Winter Sports
+</pre>
 * Category list dump
+<pre>
 format appeals = Appeals
 format bulletins = Bulletins
 format discussionandtalk = Discussion & Talk
