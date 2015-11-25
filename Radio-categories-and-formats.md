@@ -1,4 +1,6 @@
 * Category list dump
+
+<pre>
 genre comedy = Comedy
   genre comedy/character = Character
   genre comedy/impressionists = Impressionists
@@ -119,3 +121,4 @@ format phoneins = Phone-ins
 format readings = Readings
 format reality = Reality
 format talentshows = Talent Shows
+</pre>
