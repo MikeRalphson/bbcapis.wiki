@@ -15,7 +15,9 @@ format phoneins = Phone-ins
 format readings = Readings
 format reality = Reality
 format talentshows = Talent Shows
+</pre>
 * Category list dump
+<pre>
 genre childrens = Children's
   genre childrens/activities = Activities
   genre childrens/drama = Drama
@@ -165,5 +167,4 @@ genre sport = Sport
   genre sport/wintersports = Winter Sports
   genre sport/wrestling = Wrestling
 genre weather = Weather
-
 </pre>
