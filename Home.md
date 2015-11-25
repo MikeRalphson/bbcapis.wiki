@@ -1,6 +1,6 @@
 # BBC Parse project
 
-Nodejs utilities to extract PID data from category feeds, with the benefit of 30-day programme availability.
+Nodejs utilities to extract PID data from the BBC's category feeds, with the benefit of 30-day programme availability.
 
 Includes tools to dump BBC category and format codes, rebuild the [get_iplayer](http://www.infradead.org/get_iplayer/html/get_iplayer.html) download history from existing files, and to ignore programmes (add them to the get_iplayer download history without actually downloading then) by episode, series or brand PID.
 
