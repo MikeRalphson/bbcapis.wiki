@@ -7,7 +7,9 @@ Includes tools to dump BBC category and format codes, rebuild the get_iplayer do
 A Nitro based version is also in development.
 
 [FAQ](faq)
+
 [Radio formats and genres](Radio-categories-and-formats)
+
 [TV formats and genres](TV-categories-and-formats)
 
     Usage: d:\nodejs\bbcparse\progs.js category domain format|genre|search [PID]
