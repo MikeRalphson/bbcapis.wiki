@@ -11,3 +11,7 @@
 ### JS
 
 [api.js](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.js)
+
+# Documentation
+[Getting started with Nitro](https://developer.bbc.co.uk/content/nitro-quickstart)
+[Nitro for Clients](https://developer.bbc.co.uk/sites/default/files/Nitro%20for%20Clients.pdf)
