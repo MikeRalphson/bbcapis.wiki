@@ -6,7 +6,7 @@
 
 ### JSON
 
-[api.xml](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.json)
+[api.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.json)
 
 ### JS
 
