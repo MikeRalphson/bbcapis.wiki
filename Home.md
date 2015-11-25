@@ -8,6 +8,8 @@ A Nitro based version is also in development.
 
 [FAQ](faq)
 
-
-
-
+    Usage: d:\nodejs\bbcparse\progs.js category domain format|genre|search [PID]
+    Category defaults to drama/scifiandfantasy
+    Domain defaults to radio
+    Aggregation defaults to genre
+    PID defaults to all PIDS
