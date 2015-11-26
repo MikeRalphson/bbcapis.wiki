@@ -1,5 +1,5 @@
-{
-  "nitro": {
+    {
+    "nitro": {
     "pagination": {
       "next": {
         "href" : "/nitro/api/schedules?page=2&page_size=2&sid=bbc_one_london&start_from=2014-10-08T16%3a30%3a00Z"
@@ -91,5 +91,5 @@
         }
       ]
     }
-  }
-}
+    }
+    }
