@@ -1,4 +1,5 @@
 # Category list dump
+<pre>
 C00193 genre comedy = Comedy
   C00202 genre comedy/character = Character
   C00194 genre comedy/impressionists = Impressionists
@@ -106,3 +107,4 @@ C00081 genre sport = Sport
   C00090 genre sport/tennis = Tennis
   C00110 genre sport/winterolympics = Winter Olympics
   C00123 genre sport/wintersports = Winter Sports
+</pre>
