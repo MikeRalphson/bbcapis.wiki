@@ -1,17 +1,17 @@
 # ![Nitro logo](http://mermade.github.io/images/testcard2.jpg)
 # BBC Parse project
 
-Nodejs utilities to extract PID data from the BBC's category feeds, with the benefit of 30-day programme availability.
+Nodejs utilities to extract PID data from the BBC's **Nitro** and legacy /programmes feeds, by category, with the benefit of 30-day programme availability.
 
 Includes tools to dump BBC category and format codes, rebuild the [get_iplayer](http://www.infradead.org/get_iplayer/html/get_iplayer.html) download history from existing files, and to ignore programmes (add them to the get_iplayer download history without actually downloading them) by episode, series or brand PID.
-
-A Nitro based version is also in development.
 
 [FAQ](faq)
 
 [Radio formats and genres](Radio-categories-and-formats)
 
 [TV formats and genres](TV-categories-and-formats)
+
+[MediaSet values](MediaSet-values)
 
     Usage: d:\nodejs\bbcparse\progs.js category domain format|genre|search [PID]
     Category defaults to drama/scifiandfantasy
