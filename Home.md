@@ -13,11 +13,19 @@ Includes tools to dump BBC category and format codes, rebuild the [get_iplayer](
 
 [MediaSet values](MediaSet-values)
 
-    Usage: d:\nodejs\bbcparse\progs.js category domain format|genre|search [PID]
-    Category defaults to drama/scifiandfantasy
-    Domain defaults to radio
-    Aggregation defaults to genre
-    PID defaults to all PIDS
+<pre>
+Usage: node nitro
+
+  -h, --help        display this help
+  -f, --format=ARG  Set category type=format and format=ARG
+  -g, --genre=ARG   Set category type=genre and genre=ARG
+  -s, --search=ARG  Search metadata. Can use title: or synopses: prefix
+  -d, --domain=ARG  Set domain = radio,tv or both
+  -i, --imminent    Set availability to pending (default is available)
+  -p, --pid=ARG+    Query by individual pid(s), ignores options above
+  -a, --all         Show programme regardless of presence in download_history
+  -u, --upcoming    Show programme schedule information not history
+</pre>
 
     Usage: d:\nodejs\bbcparse\populate_download_history.js pathspec
 
