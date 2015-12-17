@@ -13,6 +13,8 @@ Includes tools to dump BBC category and format codes, rebuild the [get_iplayer](
 
 [MediaSet values](MediaSet-values)
 
+[Channel Identifiers](MasterBrand-(channel)-ids)
+
 <pre>
 Usage: node nitro
 
