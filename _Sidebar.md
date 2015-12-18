@@ -7,11 +7,11 @@
 
 ### JSON
 
-[api.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.json)
+* [api.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.json)
 
 ### JS
 
-[api.js](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.js)
+* [api.js](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.js)
 
 ### Postman
 [Collection](https://www.getpostman.com/collections/831d1ae6bf2bcaf193c3)
