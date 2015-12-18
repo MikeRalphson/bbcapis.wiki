@@ -1,1 +1,1 @@
-[Centralised get_iplayer cache](https://raw.githubusercontent.com/Mermade/filestore/master/doc/gi_cache/index.html)
+[Centralised get_iplayer cache](https://rawgit.com/Mermade/filestore/master/doc/gi_cache/index.html)
