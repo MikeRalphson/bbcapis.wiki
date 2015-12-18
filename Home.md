@@ -1,5 +1,4 @@
-# ![Nitro logo](http://mermade.github.io/images/testcard2.jpg)
-# BBC Parse project
+# ![Nitro logo](http://mermade.github.io/images/testcard2.jpg) # BBC Parse project
 
 Nodejs utilities to extract PID data from the BBC's **Nitro** and legacy /programmes feeds, by category, with the benefit of 30-day programme availability. Web interface [also available](http://mermade.github.io/bbc/category.html)
 
