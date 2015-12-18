@@ -14,7 +14,7 @@
 * [api.js](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.js)
 
 ### Postman
-[Collection](https://www.getpostman.com/collections/831d1ae6bf2bcaf193c3)
+* [Collection](https://www.getpostman.com/collections/831d1ae6bf2bcaf193c3)
 
 # Documentation
 * [Getting started with Nitro](https://developer.bbc.co.uk/content/nitro-quickstart)
