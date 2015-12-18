@@ -2,9 +2,8 @@
 
 ### XML
 
-[api.xml](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.xml)
-
-[nitro-schema.xsd](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/nitro-schema.xsd)
+* [api.xml](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.xml)
+* [nitro-schema.xsd](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/nitro-schema.xsd)
 
 ### JSON
 
