@@ -8,6 +8,7 @@
 ### JSON
 
 * [api.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.json)
+* [swagger.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
 
 ### JS
 
