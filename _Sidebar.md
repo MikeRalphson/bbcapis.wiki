@@ -21,6 +21,7 @@
 * [Getting started with Nitro](https://developer.bbc.co.uk/content/nitro-quickstart)
 * [Nitro for Clients](https://developer.bbc.co.uk/sites/default/files/Nitro%20for%20Clients.pdf)
 * [Swagger UI](http://mermade.github.io/swagger/index.html)
+
 ![Swagger Badge](http://online.swagger.io/validator?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
 
 # Old Documentation
