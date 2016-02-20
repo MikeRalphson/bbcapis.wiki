@@ -30,3 +30,4 @@
 
 # Old Documentation
 * [Programmes Ontology](http://www.bbc.co.uk/ontologies/po)
+* [Designing a URL structure for BBC Programmes](http://smethur.st/posts/176135860)
