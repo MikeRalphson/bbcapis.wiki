@@ -16,6 +16,7 @@
 
 ### Postman
 * [Collection](https://www.getpostman.com/collections/831d1ae6bf2bcaf193c3)
+* [![Run in Postman](https://s3.amazonaws.com/postman-static/run-button.png)](https://www.getpostman.com/run-collection/831d1ae6bf2bcaf193c3)
 
 # Documentation
 * [Getting started with Nitro](https://developer.bbc.co.uk/content/nitro-quickstart)
