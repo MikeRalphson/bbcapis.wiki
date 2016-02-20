@@ -8,7 +8,6 @@
 ### JSON
 
 * [api.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.json)
-* [swagger.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
 
 ### JS
 
@@ -19,8 +18,9 @@
 * [![Run in Postman](https://s3.amazonaws.com/postman-static/run-button.png)](https://www.getpostman.com/run-collection/831d1ae6bf2bcaf193c3)
 
 ### Swagger (OpenAPI spec)
+* [swagger.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
 * [Swagger UI](http://mermade.github.io/swagger/index.html)
-![Swagger Badge](https://online.swagger.io/validator?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
+* ![Swagger Badge](https://online.swagger.io/validator?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
 
 # Documentation
 * [Getting started with Nitro](https://developer.bbc.co.uk/content/nitro-quickstart)
