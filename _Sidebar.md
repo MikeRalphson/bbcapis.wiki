@@ -18,12 +18,14 @@
 * [Collection](https://www.getpostman.com/collections/831d1ae6bf2bcaf193c3)
 * [![Run in Postman](https://s3.amazonaws.com/postman-static/run-button.png)](https://www.getpostman.com/run-collection/831d1ae6bf2bcaf193c3)
 
+### Swagger (OpenAPI spec)
+* [Swagger UI](http://mermade.github.io/swagger/index.html)
+![Swagger Badge](https://online.swagger.io/validator?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
+
 # Documentation
 * [Getting started with Nitro](https://developer.bbc.co.uk/content/nitro-quickstart)
 * [Nitro for Clients](https://developer.bbc.co.uk/sites/default/files/Nitro%20for%20Clients.pdf)
-* [Swagger UI](http://mermade.github.io/swagger/index.html)
-
-![Swagger Badge](https://online.swagger.io/validator?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
+* [New draft documentation](https://developer.bbc.co.uk/content/programmes-api)
 
 # iBL Schema
 * [ibl.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/ibl.json)
