@@ -23,7 +23,7 @@
 * [Nitro for Clients](https://developer.bbc.co.uk/sites/default/files/Nitro%20for%20Clients.pdf)
 * [Swagger UI](http://mermade.github.io/swagger/index.html)
 
-![Swagger Badge](http://online.swagger.io/validator?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
+* [![Swagger Badge](http://online.swagger.io/validator?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)]
 
 # iBL Schema
 * [ibl.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/ibl.json)
