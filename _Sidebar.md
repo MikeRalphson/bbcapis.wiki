@@ -26,7 +26,7 @@
 ![Swagger Badge](http://online.swagger.io/validator?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
 
 # iBL Schema
-* [schema.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/schema.json)
+* [ibl.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/ibl.json)
 
 # Old Documentation
 * [Programmes Ontology](http://www.bbc.co.uk/ontologies/po)
