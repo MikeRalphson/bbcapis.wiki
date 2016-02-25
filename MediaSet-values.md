@@ -18,6 +18,7 @@ audio-syndication-high
 audio-syndication-low
 audio-syndication-med
 audio-syndication-vlow
+freesat
 iptv-all
 iptv-sd
 journalism-flash-3g
