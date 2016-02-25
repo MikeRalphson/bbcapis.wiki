@@ -1,5 +1,5 @@
 ## This is not an exhaustive list
-### As of 04/12/2015
+### As of 04/12/2015, updated 25/02/2016
 <pre>
 android-download-high
 android-mainprofile-phone
@@ -34,6 +34,9 @@ mobile-phone-main
 mobile-tablet-baseline
 mobile-tablet-main
 pc
+pc-bigscreen
+pc-sd
+ps3
 emp
 ms-legacy
 </pre>
