@@ -20,7 +20,7 @@
 ### Swagger (OpenAPI spec)
 * [swagger.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
 * [Swagger UI](http://mermade.github.io/swagger/index.html)
-* [![Swagger Badge](https://online.swagger.io/validator?url=https%3A%2F%2Fraw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
+* [![Swagger Badge](https://online.swagger.io/validator?url=https%3A%2F%2Fraw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)](https://online.swagger.io/validator?url=https%3A%2F%2Fraw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
 
 # Documentation
 * [Getting started with Nitro](https://developer.bbc.co.uk/content/nitro-quickstart)
