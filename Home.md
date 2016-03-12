@@ -10,6 +10,8 @@ Includes tools to build RSS feeds, dump BBC category and format codes, rebuild t
 
 [TV formats and genres](TV-categories-and-formats)
 
+[iBL categories](iBL-categories)
+
 [MediaSet values](MediaSet-values)
 
 [Channel Identifiers](MasterBrand-(channel)-ids)
