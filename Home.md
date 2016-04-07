@@ -16,18 +16,26 @@ Includes tools to build RSS feeds, dump BBC category and format codes, rebuild t
 
 [Channel Identifiers](MasterBrand-(channel)-ids)
 
+[ImageChef Recipes](ImageChef-recipes)
+
 <pre>
 Usage: node nitro
 
-  -h, --help        display this help
-  -f, --format=ARG  Set category type=format and format=ARG
-  -g, --genre=ARG   Set category type=genre and genre=ARG
-  -s, --search=ARG  Search metadata. Can use title: or synopses: prefix
-  -d, --domain=ARG  Set domain = radio,tv or both
-  -i, --imminent    Set availability to pending (default is available)
-  -p, --pid=ARG+    Query by individual pid(s), ignores options above
-  -a, --all         Show programme regardless of presence in download_history
-  -u, --upcoming    Show programme schedule information not history
+  -h, --help              display this help
+  -b, --index_base        get_iplayer index base, defaults to 10000
+  -c, --channel=ARG       Filter by channel id
+  -d, --domain=ARG        Set domain = radio,tv or both
+  -f, --format=ARG+       Filter by format id
+  -g, --genre=ARG+        Filter by genre id. all to reset
+  -i, --imminent          Set availability to pending (default is available)
+  -s, --search=ARG        Search metadata. Can use title: or synopses: prefix
+  -t, --payment_type=ARG  Set payment_type to free*,bbcstore,uscsvod
+  -p, --pid=ARG+          Query by individual pid(s), ignores options above
+  -a, --all               Show programme regardless of presence in download_history
+  -m, --mediaset          Dump mediaset information, most useful with -p
+  -o, --output            output in get_iplayer cache format
+  -r, --rss=ARG           output in RSS 2.0 format
+  -u, --upcoming          Show programme schedule information not history
 </pre>
 
     Usage: d:\nodejs\bbcparse\populate_download_history.js pathspec
