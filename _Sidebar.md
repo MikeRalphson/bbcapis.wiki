@@ -29,6 +29,8 @@
 
 # iBL Schema
 * [ibl.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/ibl.json)
+* [swagger.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/swagger.json)
+* [Swagger UI](http://mermade.github.io/swagger/index.html?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/swagger.json)
 
 # Old Documentation
 * [Programmes Ontology](http://www.bbc.co.uk/ontologies/po)
