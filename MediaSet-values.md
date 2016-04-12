@@ -43,6 +43,7 @@ mobile-phone-main
 mobile-tablet-baseline
 mobile-tablet-main
 ms-legacy
+partner
 pc
 pc-bigscreen
 pc-sd
