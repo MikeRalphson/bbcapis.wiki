@@ -1,5 +1,10 @@
 ## This is not an exhaustive list
 ### As of 04/12/2015, updated 14/04/2016
+
+Bold are main/current modes as far as can be determined.
+
+Journalism modes are used by BBC News and Sport.
+
 <pre>
 android-download-high
 android-mainprofile-phone
@@ -9,9 +14,9 @@ android-phone-rtmp-low
 android-phone-tablet-rtmp-3g
 android-tablet-rtmp
 apple-ios-download-high
-apple-ipad-hls
-apple-iphone4-hls
-apple-iphone4-ipad-hls-3g
+<b>apple-ipad-hls</b>
+<b>apple-iphone4-hls</b>
+<b>apple-iphone4-ipad-hls-3g</b>
 audio-syndication
 audio-syndication-dash
 audio-syndication-high
@@ -27,24 +32,24 @@ flash-iplayer-sd-ns
 freesat
 iptv-all
 iptv-sd
-journalism-flash-3g
+<b>journalism-flash-3g</b>
 journalism-flash-mobile
 journalism-flash-tablet
-journalism-http-3g
-journalism-http-mobile
-journalism-http-tablet
-journalism-pc
+<b>journalism-http-3g</b>
+<b>journalism-http-mobile</b>
+<b>journalism-http-tablet</b>
+<b>journalism-pc</b>
 legacy-iptv-all
 legacy-iptv-sd
-mobile-cellular-baseline
-mobile-cellular-main
-mobile-phone-baseline
-mobile-phone-main
-mobile-tablet-baseline
-mobile-tablet-main
+<b>mobile-cellular-baseline</b>
+<b>mobile-cellular-main</b>
+<b>mobile-phone-baseline</b>
+<b>mobile-phone-main</b>
+<b>mobile-tablet-baseline</b>
+<b>mobile-tablet-main</b>
 ms-legacy
 partner
-pc
+<b>pc</b>
 pc-bigscreen
 pc-sd
 ps3
@@ -53,44 +58,3 @@ stb-sd-all-h264
 stb-sd-med-h264
 stb-sd-all-h264-abr
 </pre>
-
-````javascript
-				flash : {
-					desktop : "pc",
-					cellular : "mobile-cellular-baseline",
-					mobile : "mobile-phone-baseline",
-					tablet : "mobile-tablet-baseline"
-				},
-				html5 : {
-					desktop : "apple-ipad-hls",
-					cellular : "apple-iphone4-ipad-hls-3g",
-					mobile : "apple-iphone4-hls",
-					tablet : "apple-ipad-hls"
-				},
-				j2 : {
-					desktop : "pc",
-					cellular : "mobile-cellular-main",
-					mobile : "mobile-phone-main",
-					tablet : "mobile-tablet-main"
-				}
-			},
-			journalism : {
-				flash : {
-					desktop : "journalism-pc",
-					cellular : "journalism-flash-3g",
-					mobile : "journalism-flash-3g",
-					tablet : "journalism-flash-3g"
-				},
-				html5 : {
-					desktop : "journalism-http-tablet",
-					cellular : "journalism-http-3g",
-					mobile : "journalism-http-mobile",
-					tablet : "journalism-http-tablet"
-				},
-				j2 : {
-					desktop : "journalism-http-tablet",
-					cellular : "journalism-http-3g",
-					mobile : "journalism-http-mobile",
-					tablet : "journalism-http-tablet"
-				}
-````
