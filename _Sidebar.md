@@ -8,6 +8,7 @@
 ### JSON
 
 * [api.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.json)
+* [nitro-schema.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/nitro-schema.json)
 
 ### JS
 
