@@ -1,5 +1,5 @@
 ## This is not an exhaustive list
-### As of 04/12/2015, updated 25/02/2016
+### As of 04/12/2015, updated 14/04/2016
 <pre>
 android-download-high
 android-mainprofile-phone
@@ -53,3 +53,44 @@ stb-sd-all-h264
 stb-sd-med-h264
 stb-sd-all-h264-abr
 </pre>
+
+````javascript
+				flash : {
+					desktop : "pc",
+					cellular : "mobile-cellular-baseline",
+					mobile : "mobile-phone-baseline",
+					tablet : "mobile-tablet-baseline"
+				},
+				html5 : {
+					desktop : "apple-ipad-hls",
+					cellular : "apple-iphone4-ipad-hls-3g",
+					mobile : "apple-iphone4-hls",
+					tablet : "apple-ipad-hls"
+				},
+				j2 : {
+					desktop : "pc",
+					cellular : "mobile-cellular-main",
+					mobile : "mobile-phone-main",
+					tablet : "mobile-tablet-main"
+				}
+			},
+			journalism : {
+				flash : {
+					desktop : "journalism-pc",
+					cellular : "journalism-flash-3g",
+					mobile : "journalism-flash-3g",
+					tablet : "journalism-flash-3g"
+				},
+				html5 : {
+					desktop : "journalism-http-tablet",
+					cellular : "journalism-http-3g",
+					mobile : "journalism-http-mobile",
+					tablet : "journalism-http-tablet"
+				},
+				j2 : {
+					desktop : "journalism-http-tablet",
+					cellular : "journalism-http-3g",
+					mobile : "journalism-http-mobile",
+					tablet : "journalism-http-tablet"
+				}
+````
