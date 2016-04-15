@@ -6,14 +6,14 @@ Bold are main/current modes as far as can be determined.
 Journalism modes are used by BBC News and Sport.
 
 <pre>
-android-download-high
+<b>android-download-high</b>
 android-mainprofile-phone
 android-mainprofile-tablet
-android-phone-rtmp-high
+<b>android-phone-rtmp-high</b>
 android-phone-rtmp-low
-android-phone-tablet-rtmp-3g
+<b>android-phone-tablet-rtmp-3g</b>
 android-tablet-rtmp
-apple-ios-download-high
+<b>apple-ios-download-high</b>
 <b>apple-ipad-hls</b>
 <b>apple-iphone4-hls</b>
 <b>apple-iphone4-ipad-hls-3g</b>
