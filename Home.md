@@ -1,8 +1,12 @@
-# ![Nitro logo](http://mermade.github.io/images/testcard2.jpg) BBC Parse project
+# ![Nitro logo](http://mermade.github.io/images/testcard2.jpg) BBC Parse / Open-Nitro project
 
-Nodejs utilities to extract PID data from the BBC's **Nitro** and legacy /programmes feeds, by category, with the benefit of 30-day programme availability. Web interface [also available](http://mermade.github.io/bbc/category.html). RSS adaptor [here](https://bbc-rss.herokuapp.com)
+Nodejs utilities to extract PID data from the BBC's **Nitro** and legacy /programmes feeds, by category, with the benefit of 30-day programme availability. 
 
 Includes tools to build RSS feeds, dump BBC category and format codes, rebuild the [get_iplayer](http://www.infradead.org/get_iplayer/html/get_iplayer.html) download history from existing files, and to ignore programmes (add them to the get_iplayer download history without actually downloading them) by episode, series or brand PID.
+
+A web interface [is also available](http://mermade.github.io/bbc/category.html). The RSS adaptor [here](https://bbc-rss.herokuapp.com) aims to replace the official BBC RSS feeds which were discontinued in October 2014.
+
+An 'SDK' is provided to ease Nitro client development. This powers [Nitro9](https://morph.io/MikeRalphson/Nitro9), a tool to build an offline database from iPlayer for research purposes.
 
 [FAQ](faq)
 
