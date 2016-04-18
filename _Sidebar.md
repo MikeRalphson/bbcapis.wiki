@@ -24,9 +24,9 @@
 * [![Swagger Badge](https://online.swagger.io/validator?url=https%3A%2F%2Fraw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)](https://online.swagger.io/validator?url=https%3A%2F%2Fraw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
 
 # Documentation
+* [New draft documentation](https://developer.bbc.co.uk/content/programmes-api)
 * [Getting started with Nitro](https://developer.bbc.co.uk/content/nitro-quickstart)
 * [Nitro for Clients](https://developer.bbc.co.uk/sites/default/files/Nitro%20for%20Clients.pdf)
-* [New draft documentation](https://developer.bbc.co.uk/content/programmes-api)
 
 # iBL Schema
 * [ibl.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/ibl.json)
