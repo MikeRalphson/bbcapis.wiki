@@ -32,6 +32,7 @@
 * [ibl.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/ibl.json)
 * [swagger.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/swagger.json)
 * [Swagger UI](http://mermade.github.io/swagger/index.html?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/swagger.json)
+* [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/ed954f41dbfbf670b323)
 
 # Old Documentation
 * [Programmes Ontology](http://www.bbc.co.uk/ontologies/po)
