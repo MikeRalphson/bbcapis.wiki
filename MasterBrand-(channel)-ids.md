@@ -1,3 +1,21 @@
+# New! Non-BBC masterbrands
+
+<pre>
+bbcmonitoring,undefined,BBC Monitoring,s0000022
+bbcstore,undefined,BBC Store,s0000019
+channel4,undefined,Channel 4,s0000004
+community_channel,undefined,Community Channel,s0000013
+five,undefined,Five,s0000005
+itv,undefined,ITV,s0000003
+msn,undefined,MSN,s0000012
+s4c,undefined,S4C Interlinking,s0000011
+s4cpbs,s4c,S4C,s0000017
+seesaw,undefined,SeeSaw,s0000010
+shakespeare_archive,undefined,BBC Shakespeare,s0000021
+thespace,undefined,The Space,s0000018
+uktv,undefined,UKTV,s0000020
+</pre>
+
 <pre>
 bbc_1xtra,BBC Radio 1Xtra
 bbc_6music,BBC Radio 6 Music
