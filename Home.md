@@ -20,7 +20,7 @@ An 'SDK' is provided to ease Nitro client development. This powers [Nitro9](http
 
 [Channel Identifiers](MasterBrand-(channel)-ids)
 
-[Nitro Partner Ids](Nitro-partner-ids)
+New! [Nitro Partner Ids](Nitro-partner-ids)
 
 [ImageChef Recipes](ImageChef-recipes)
 
