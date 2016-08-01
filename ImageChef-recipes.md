@@ -1,3 +1,7 @@
+http://ichef.bbci.co.uk/images/ic/$recipe/p02wkrw1.jpg
+
+Replace `$recipe` with one of the resolutions below:
+
 |Square|16x9|Native|
 |---|---|---|
 16x16|16x9|16xn
