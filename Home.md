@@ -22,7 +22,7 @@ An 'SDK' is provided to ease Nitro client development. This powers [Nitro9](http
 
 New! [Nitro Partner Ids](Nitro-partner-ids)
 
-New! [Denton Guidance Codes](Denton-codes)
+New! [Denton Guidance Codes](Denton-guidance-codes)
 
 [ImageChef Recipes](ImageChef-recipes)
 
