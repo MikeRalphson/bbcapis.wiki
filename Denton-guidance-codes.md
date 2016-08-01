@@ -1,4 +1,4 @@
-LEVEL 1 ‘DENTONS’  (which receive an on-air announcement)
+LEVEL 1 ‘DENTONS’  (which must receive an on-air announcement)
 
 |Code|Long form|Short form for EPGs etc.|
 |---|---|---|
