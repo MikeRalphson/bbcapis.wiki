@@ -1,16 +1,16 @@
 |Version|Description|
 |---|---|
-default|
-dubbedaudiodescribed|
-editorial|
-iplayerversion|
-legal|
-lengthened|
-opensubtitled|
-other|
-podcast|
-prewatershed|
-shortened|
-signed|
-technicalreplacement|
-unknown|
+default|Default version
+dubbedaudiodescribed|Audio-described video
+editorial|Edited version
+iplayerversion|iPlayer version
+legal|Edited for legal reasons
+lengthened|Extended version of broadcast
+opensubtitled|Subtitled version
+other|Non-default version, other reason
+podcast|Podcast, available DRM-free
+prewatershed|Edited for content
+shortened|Trimmed version of broadcast
+signed|Signing for the hearing impaired in-vision
+technicalreplacement|Edited for technical reasons
+unknown|Non-default version, reason unknown
