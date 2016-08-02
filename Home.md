@@ -14,8 +14,6 @@ An 'SDK' is provided to ease Nitro client development. This powers [Nitro9](http
 
 [TV formats and genres](TV-categories-and-formats)
 
-[iBL categories](iBL-categories)
-
 [MediaSet values](MediaSet-values)
 
 [Channel Identifiers](MasterBrand-(channel)-ids)
@@ -24,7 +22,9 @@ New! [Nitro Partner Ids](Nitro-partner-ids)
 
 New! [Denton Guidance Codes](Denton-guidance-codes)
 
-[ImageChef Recipes](ImageChef-recipes)
+Updated! [ImageChef Recipes](ImageChef-recipes)
+
+[iBL categories](iBL-categories)
 
 <pre>
 Usage: node nitro
