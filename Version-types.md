@@ -1,6 +1,6 @@
 |Version|Description|
 |---|---|
-default|Default version
+original|Default version
 dubbedaudiodescribed|Audio-described video
 editorial|Edited version
 iplayerversion|iPlayer version
