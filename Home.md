@@ -22,6 +22,8 @@ New! [Nitro Partner Ids](Nitro-partner-ids)
 
 New! [Denton Guidance Codes](Denton-guidance-codes)
 
+New! [Version Types](Version-types)
+
 Updated! [ImageChef Recipes](ImageChef-recipes)
 
 [iBL categories](iBL-categories)
