@@ -38,5 +38,6 @@
 # Old Documentation
 * [Programmes Ontology](http://www.bbc.co.uk/ontologies/po)
 * [Designing a URL structure for BBC Programmes](http://smethur.st/posts/176135860)
+* [Graffle sql schema](http://www.bbc.co.uk/blogs/radiolabs/netpub3.7.graffle.pdf)
 * [Backstage search](http://bbc.openlinksw.com/)
 * [SparQL Endpoint](http://bbc.openlinksw.com/sparql)
