@@ -1,6 +1,6 @@
 Schema http://www.bbc.co.uk/refdata/mpeg7cs/DentonContentWarningCS/2010/04/19
 
-Denton Codes are named after [Sir Charles Denton](https://en.wikipedia.org/wiki/Charles_Denton_(television_and_film_producer)), chairman of a joint working party of the BBC, the Independent Television Commission and the Broadcasting Standards Commission, which prepared the report 'Violence and the Viewer'.
+Denton Codes are named after [Sir Charles Denton](https://en.wikipedia.org/wiki/Charles_Denton_(television_and_film_producer)), chairman of a joint working party of the BBC, the Independent Television Commission and the Broadcasting Standards Commission, which prepared the report ['Violence and the Viewer'](http://webarchive.nationalarchives.gov.uk/20040104233440/http://www.ofcom.org.uk/static/archive/itc/research/violence_and_the_viewer.doc).
 
 LEVEL 1 ‘DENTONS’  (which MUST receive an on-air announcement)
 
