@@ -82,3 +82,11 @@ Replace `$recipe` with one of the resolutions below, and $pid with an **image-pi
 1216x1216|1216x684|1216xn|
 1232x1232|1232x693|1232xn|
 1248x1248|1248x702|1248xn|
+
+...
+
+Up to the following resolution has been seen in the wild:
+
+|Square|16x9|Native|
+|---|---|---|
+1920x1920|1920x1080|1920xn|
