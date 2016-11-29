@@ -18,7 +18,7 @@ An 'SDK' is provided to ease Nitro client development. This powers [Nitro9](http
 
 [Channel Identifiers](MasterBrand-(channel)-ids)
 
-New! [Nitro Partner Ids](Nitro-partner-ids)
+[Nitro Partner Ids](Nitro-partner-ids) **Updated 2016-11-29**
 
 New! [Denton Guidance Codes](Denton-guidance-codes)
 
