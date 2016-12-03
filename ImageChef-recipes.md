@@ -92,4 +92,4 @@ And in 16px increments up to the following resolution has been seen in the wild:
 |Square|16x9|Native|
 |---|---|---|
 1920x1920|1920x1080|1920xn|
-3000x3000|n/a|3000xn|
+3000x3000|n/a|n/a|
