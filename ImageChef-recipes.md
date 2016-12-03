@@ -2,6 +2,8 @@ Template URL: http://ichef.bbci.co.uk/images/ic/$recipe/$pid.jpg
 
 Replace `$recipe` with one of the resolutions below, and $pid with an **image-pid** e.g. http://ichef.bbci.co.uk/images/ic/512x288/p043b9km.jpg
 
+The raw picture at its native resolution is available at http://ichef.bbci.co.uk/images/ic/raw/p043b9km.jpg
+
 |Square|16x9|Native|
 |---|---|---|
 16x16|16x9|16xn
@@ -85,8 +87,9 @@ Replace `$recipe` with one of the resolutions below, and $pid with an **image-pi
 
 ...
 
-Up to the following resolution has been seen in the wild:
+And in 16px increments up to the following resolution has been seen in the wild:
 
 |Square|16x9|Native|
 |---|---|---|
 1920x1920|1920x1080|1920xn|
+3000x3000|n/a|3000xn|
