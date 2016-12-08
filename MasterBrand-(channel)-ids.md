@@ -1,19 +1,20 @@
 # New! Non-BBC masterbrands
 
 <pre>
-bbcmonitoring,undefined,BBC Monitoring,s0000022
-bbcstore,undefined,BBC Store,s0000019
-channel4,undefined,Channel 4,s0000004
-community_channel,undefined,Community Channel,s0000013
-five,undefined,Five,s0000005
 itv,undefined,ITV,s0000003
-msn,undefined,MSN,s0000012
-s4c,undefined,S4C Interlinking,s0000011
-s4cpbs,s4c,S4C,s0000017
+channel4,undefined,Channel 4,s0000004
+five,undefined,Five,s0000005
 seesaw,undefined,SeeSaw,s0000010
-shakespeare_archive,undefined,BBC Shakespeare,s0000021
+s4c,undefined,S4C Interlinking,s0000011
+msn,undefined,MSN,s0000012
+community_channel,undefined,Community Channel,s0000013
+s4cpbs,s4c,S4C,s0000017
 thespace,undefined,The Space,s0000018
 uktv,undefined,UKTV,s0000020
+shakespeare_archive,undefined,BBC Shakespeare,s0000021
+bbcmonitoring,undefined,BBC Monitoring,s0000022
+bbcstore,undefined,BBC Store,s0000019
+itv_bbc_extra,undefined,ITV - BBC Extra,s0000025
 </pre>
 
 ### BBC masterbrands
