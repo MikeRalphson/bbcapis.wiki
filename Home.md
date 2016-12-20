@@ -10,7 +10,7 @@ An 'SDK' is provided to ease Nitro client development. This powers [Nitro9](http
 
 [FAQ](faq)
 
-[Radio formats and genres](Radio-categories-and-formats)
+[Radio formats and genres](Radio-categories-and-formats) **Updated 2016-12-20**
 
 [TV formats and genres](TV-categories-and-formats)
 
