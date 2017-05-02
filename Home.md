@@ -2,7 +2,7 @@
 
 Nodejs utilities to extract PID data from the BBC's **Nitro**, iBL (iPlayer Business Layer) and legacy /programmes feeds, by category, with the benefit of 30-day programme availability. 
 
-Includes tools to build RSS feeds, dump BBC category codes, format codes, masterbrand (channel) ids, linear service ids, partner ids, rebuild the [get_iplayer](http://www.infradead.org/get_iplayer/html/get_iplayer.html) download history from existing files, and to ignore programmes (add them to the get_iplayer download history without actually downloading them) by episode, series or brand PID.
+Includes tools to dump BBC category codes, format codes, masterbrand (channel) ids, linear service ids, partner ids, rebuild the [get_iplayer](http://www.infradead.org/get_iplayer/html/get_iplayer.html) download history from existing files, and to ignore programmes (add them to the get_iplayer download history without actually downloading them) by episode, series or brand PID.
 
 A web interface [is also available](http://mermade.github.io/bbc/category.html). The RSS adaptor [here](https://bbc-rss.herokuapp.com) aims to replace the official BBC RSS feeds which were discontinued in October 2014.
 
