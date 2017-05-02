@@ -46,7 +46,6 @@ Usage: node nitro
   -a, --all               Show programme regardless of presence in download_history
   -m, --mediaset          Dump mediaset information, most useful with -p
   -o, --output            output in get_iplayer cache format
-  -r, --rss=ARG           output in RSS 2.0 format
   -u, --upcoming          Show programme schedule information not history
 </pre>
 
