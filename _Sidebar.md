@@ -35,6 +35,10 @@
 * [Swagger UI](http://mermade.github.io/swagger/index.html?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/swagger.json)
 * [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/ed954f41dbfbf670b323)
 
+# RMS (BLUR/PULP) Documentation
+* [Swagger UI](https://rms.api.bbc.co.uk/docs/)
+* [swagger.json](https://rms.api.bbc.co.uk/docs/swagger.json)
+
 # Old Documentation
 * [Programmes Ontology](http://www.bbc.co.uk/ontologies/po)
 * [Designing a URL structure for BBC Programmes](http://smethur.st/posts/176135860)
