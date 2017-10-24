@@ -25,8 +25,8 @@
 
 # Documentation
 * [New draft documentation](https://live-bbc.devportal.apigee.io/content/programmes-api)
-* [Getting started with Nitro](https://developer.bbc.co.uk/content/nitro-quickstart)
-* [Nitro for Clients](https://developer.bbc.co.uk/sites/default/files/Nitro%20for%20Clients.pdf)
+* [Getting started with Nitro](https://live-bbc.devportal.apigee.io/content/nitro-quickstart)
+* [Nitro for Clients](https://live-bbc.devportal.apigee.io/sites/default/files/Nitro%20for%20Clients.pdf)
 
 # iBL Schema
 * [ibl.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/ibl.json)
