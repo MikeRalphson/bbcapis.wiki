@@ -16,4 +16,4 @@ s0000021|Shakespeare Archive|Shakespeare Archive. Partner ID created to manage t
 s0000022|BBC Monitoring|Partner ID for BBC Monitoring content. Some BBC Monitoring content should never appear on public service products.
 s0000024|BBC Internals|Partner to allow segregation of content created for internal use and not intended for audience consumption.
 s0000025|ITV - BBC Extra|Partner to allow segregation of ITV content created for BBC Extra.
-s0000026|R&D UX Research Group - Production Tools,Partner to allow segregation of content used by the production tools from the R&D UX Research Group
+s0000026|R&D UX Research Group|Production Tools,Partner to allow segregation of content used by the production tools from the R&D UX Research Group
