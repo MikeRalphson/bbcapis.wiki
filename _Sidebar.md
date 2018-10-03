@@ -8,7 +8,7 @@
 ### JSON
 
 * [api.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/api.json)
-* [nitro-schema.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/nitro-schema.json)
+* [nitro-schema.yaml](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/nitro-schema.yaml)
 
 ### JS
 
@@ -19,9 +19,8 @@
 * [![Run in Postman](https://s3.amazonaws.com/postman-static/run-button.png)](https://www.getpostman.com/run-collection/831d1ae6bf2bcaf193c3)
 
 ### OpenAPI (swagger) documents
-* [swagger.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
-* [Swagger UI](http://mermade.github.io/swagger/index.html?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
-* [![Swagger Badge](http://dgrechka.net/swagger_validator_content_type_proxy.php?url=https%3A%2F%2Fraw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)](https://online.swagger.io/validator?url=https%3A%2F%2Fraw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/swagger.json)
+* [openapi.yaml](https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/openapi.yaml)
+* [Swagger UI](https://petstore.swagger.io/?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/nitroApi/openapi.yaml)
 
 # Documentation
 * [New draft documentation](https://live-bbc.devportal.apigee.io/content/programmes-api)
