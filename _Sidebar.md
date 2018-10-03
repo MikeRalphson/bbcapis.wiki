@@ -31,8 +31,8 @@
 # iBL Schema
 * [ibl.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/ibl.json)
 * [ibl.js](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/ibl.js)
-* [swagger.json](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/swagger.json)
-* [Swagger UI](http://mermade.github.io/swagger/index.html?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/swagger.json)
+* [openapi.yaml](https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/openapi.yaml)
+* [Swagger UI](http://mermade.github.io/swagger/index.html?url=https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/openapi.yaml)
 * [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/ed954f41dbfbf670b323)
 
 # RMS (BLUR/PULP) Documentation
