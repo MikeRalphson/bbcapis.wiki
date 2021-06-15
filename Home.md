@@ -1,4 +1,4 @@
-# ![Nitro logo](http://mermade.github.io/images/testcard2.jpg)<br/> BBC Parse Utilities / Open-Nitro project / Open iBL project
+# ![Nitro logo](http://mermade.github.io/images/testcard2.jpg)<br/> BBC API Utilities / Open-Nitro project / Open iBL project
 
 Nodejs utilities to extract PID data from the BBC's **Nitro**, iBL (iPlayer Business Layer) and legacy /programmes feeds, by category, with the benefit of 30-day programme availability. 
 
