@@ -49,6 +49,6 @@ Usage: node nitro
   -u, --upcoming          Show programme schedule information not history
 </pre>
 
-    Usage: d:\nodejs\bbcparse\populate_download_history.js pathspec
+    Usage: ./populate_download_history.js pathspec
 
-    Usage: d:\nodejs\bbcparse\ignore.js [--quick|-q] pid [pid...]
+    Usage: ./ignore.js [--quick|-q] pid [pid...]
